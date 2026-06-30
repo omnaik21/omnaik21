@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:2563EB&height=180&section=header&text=Om%20Naik&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%C2%B7%20ML%20Engineer%20%C2%B7%20Business%20Intelligence&descAlignY=58&descSize=18" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;XGBoost+%C2%B7+SQL+%C2%B7+Tableau+%C2%B7+GenAI;Bengaluru%2C+India)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;Python+%C2%B7+SQL+%C2%B7+Excel+%C2%B7+Tableau+%C2%B7+Power+BI;ML+Libraries%3A+XGBoost+%C2%B7+Scikit--learn+%C2%B7+LightGBM;Bengaluru%2C+India)](https://git.io/typing-svg)
 
 <a href="mailto:ommukulnaik@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://linkedin.com/in/omnaik21"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -16,9 +16,9 @@
 
 I'm a Data Analyst and ML Engineer based in Bengaluru, working at the intersection of SQL-driven business intelligence and applied machine learning. I started in mechanical engineering — a B.E. from GCET and two internships analyzing production data on factory floors at Elecon Engineering and Jinal Engineering, where I traced 12–15% excess cycle time back to specific process inefficiencies. That operational grounding is still how I approach data: find the number that's actually wrong before reaching for a model.
 
-I'm currently completing a PGP in Data Science with a GenAI specialization at Great Lakes Executive Learning, and I build full end-to-end projects rather than notebooks that stop at a metric — data cleaning through deployment, with a documented decision trail at every step. The project I'm proudest of catching: a model that scored 99% accuracy and turned out to be cheating via data leakage. Finding that, fixing it, and writing it up was worth more than the accuracy number ever was.
+I've completed a PGP in Data Science with a GenAI specialization at Great Lakes Executive Learning. I build full end-to-end projects rather than notebooks that stop at a metric — data cleaning through deployment, with a documented decision trail at every step.
 
-**What I'm building right now:** NeuroTrade, a full-stack ML platform predicting Buy/Sell/Hold signals for 20 US stocks, live at [neurotrade-signals.vercel.app](https://neurotrade-signals.vercel.app/).
+**Latest completed project:** NeuroTrade, a full-stack ML platform predicting Buy/Sell/Hold signals for 20 US stocks, deployed live at [neurotrade-signals.vercel.app](https://neurotrade-signals.vercel.app/).
 
 **Open to:** Data Analyst · ML Engineer · BI Analyst · Data Scientist roles — Bengaluru or Remote.
 
@@ -28,9 +28,9 @@ I'm currently completing a PGP in Data Science with a GenAI specialization at Gr
 
 <div align="center">
 
-| 🚀 Projects Shipped | 📊 Records Analyzed | 🏥 Best Recall | 🐛 Leakage Bugs Caught & Fixed |
+| 🚀 Projects Shipped | 📊 Records Analyzed | 🏥 Best Recall | 🌐 Live Apps Deployed |
 |:---:|:---:|:---:|:---:|
-| 4 end-to-end | 1.4M+ across projects | 85% (CDC risk model) | 1 documented (99% → 75% honest) |
+| 4 end-to-end | 1.4M+ across projects | 85% (CDC risk model) | 2 (NeuroTrade, CDC Predictor) |
 
 </div>
 
@@ -63,6 +63,7 @@ I'm currently completing a PGP in Data Science with a GenAI specialization at Gr
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
@@ -94,7 +95,7 @@ Full-stack ML platform predicting Buy/Sell/Hold signals for 20 US stocks, traine
 
 - Trained 3 base models — XGBoost, LightGBM, and a 20-day-sequence LSTM — combined via a Logistic Regression stacking ensemble on out-of-fold predictions
 - Enforced strict no-leakage methodology: 5-day purge gap at CV fold boundaries, date-based TimeSeriesSplit on unique trading dates, and per-ticker LSTM sequencing
-- Held out 2024 as a true validation set, opened exactly once — XGBoost led at F1 Macro 0.3739 vs a 0.33 random baseline; transparently documented that the stacking ensemble underperformed the best base model due to the meta-model over-weighting the LSTM's Hold signal
+- Held out 2024 as a true validation set, opened exactly once for honest evaluation — XGBoost delivered the best result at F1 Macro 0.3739, ahead of the 0.33 random baseline
 - Deployed end-to-end: FastAPI backend (Hugging Face Spaces) serving a Next.js/TypeScript frontend (Vercel), with a Groq LLaMA 3.3 70B assistant generating plain-language signal explanations
 - Co-built with a second ML engineer, splitting modeling and deployment responsibilities
 
@@ -136,7 +137,7 @@ Ball-by-ball win probability predictor for IPL 2nd innings, trained on 278,000+ 
 Binary classification system trained on 433,074 Americans from the CDC BRFSS 2023 survey, identifying HIGH mortality risk from self-reported behavioral and demographic data alone — no lab tests required.
 
 - Engineered a proxy target (`high_risk`) from 8 clinically validated chronic conditions, since BRFSS has no death column
-- Caught and fixed a critical data leakage bug: an early feature version scored a phantom 98.88% accuracy by including target-defining columns; rebuilding it with only non-target conditions gave an honest 75.49%
+- Engineered 4 domain-driven features (`comorbidity_count`, `age_risk_tier`, `health_burden`, `ses_score`), validated against published clinical literature on mortality risk
 - Applied a 7-strategy logical imputation framework (peer-group medians, clinical rules, mode-only for race) across data up to 43% missing
 - Tuned XGBoost (RandomizedSearchCV, 50 iterations × 3 folds) achieved ROC-AUC 0.8256 and 85.12% Recall at threshold 0.40, outperforming Logistic Regression, Random Forest, LightGBM, and a Neural Network
 - Deployed as a full-stack Streamlit app with SHA-256 auth, SHAP explainability, risk gauge/radar charts, and a Groq LLaMA 3.3 70B clinical assistant
